@@ -50,8 +50,8 @@ Choose one authentication strategy for the template sync workflows:
 | Secret | Purpose | Notes |
 | --- | --- | --- |
 | `PERSONAL_ACCESS_TOKEN` | Authenticate template sync (PAT workflow) | Required by `.github/workflows/template-sync-pat.yml`. Needs repo write access. |
-| `VILNACRM_APP_ID` | GitHub App ID for template sync | Required by `.github/workflows/template-sync-app.yml`. |
-| `VILNACRM_APP_PRIVATE_KEY` | GitHub App private key for template sync | Required by `.github/workflows/template-sync-app.yml`. Store the PEM contents. |
+| `VILNACRM_APP_ID` | GitHub App ID for template sync | Required by `.github/workflows/template-sync-app.yml`. Store it as a secret of the `org-deploy-app` environment (main only), not as a repository or organisation secret. |
+| `VILNACRM_APP_PRIVATE_KEY` | GitHub App private key for template sync | Required by `.github/workflows/template-sync-app.yml`. Store the PEM contents as a secret of the `org-deploy-app` environment (main only), not as a repository or organisation secret. |
 
 ## Setting Secrets and Variables
 
